@@ -1,6 +1,6 @@
 # AutoFACS CLI Automation
 
-AutoFACS CLI Automation is the operational layer behind the broader **AutoFACS** project: a FACS (Facial Action Coding System)-grounded computer-vision (CV) and machine-learning (ML) system for facial expression recognition. The CLI (Command-Line Interface) Automation side exists to make those workflows reproducible, auditable, and safe to run at scale.
+AutoFACS CLI Automation is the operational layer behind the broader **AutoFACS** project: a FACS (Facial Action Coding System)-grounded computer-vision and machine-learning system for facial expression recognition. The CLI automation side exists to make those workflows reproducible, auditable, and safe to run at scale.
 
 This repository documents the **Gemini CLI–oriented automation architecture** used to govern that work. It shows how sensitive CV/ML tasks can be executed through bounded prompts, explicit task templates, named-file scope, visible session logging, storage-safe workflows, and human review gates.
 
